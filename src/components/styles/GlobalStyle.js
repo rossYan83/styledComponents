@@ -1,0 +1,9 @@
+import { createGlobalStyle } from "styled-components";
+
+export const GlobalStyle = createGlobalStyle`
+  body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f5ecd7;
+  }
+`;
